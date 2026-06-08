@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Zen+Maru+Gothic:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", "Zen Maru Gothic", sans-serif;
+  --font-sans: "Zen Maru Gothic", "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-warm-50: #FFF9F2;   /* Main page canvas */
+  --color-warm-100: #FFF3E0;  /* Card containers */
+  --color-warm-200: #FFE0B2;  /* Warm tint borders / outlines */
+  --color-warm-300: #FFD59A;  /* Soft divider / hover state */
+  --color-warm-400: #FFB74D;  /* Rich Accent Yellow-Orange */
+  --color-warm-500: #FF8A65;  /* Secondary Orange Tint */
+  --color-warm-600: #F27D26;  /* Brand Primary Vibrant Orange */
+  --color-warm-700: #A1887F;  /* Auxiliary text labels / soft titles */
+  --color-warm-800: #795548;  /* Subtitle text / medium warm prose */
+  --color-warm-900: #5D4037;  /* Base body text */
+  --color-warm-950: #2D1B15;  /* High-contrast Headings and Cocoa text */
+
+  /* Core Brand Redefinition */
+  --color-brand-50: #FFF9F2;
+  --color-brand-100: #FFE0B2;
+  --color-brand-200: #FFCCBC;
+  --color-brand-300: #FFB74D;
+  --color-brand-400: #FFA726;
+  --color-brand-500: #F27D26;
+  --color-brand-600: #E65100;
+  --color-brand-700: #D84315;
+  --color-brand-800: #4E342E;
+  --color-brand-900: #2D1B15;
+  
+  /* Redefining orange palette to achieve exact parity with Design HTML details */
+  --color-orange-50: #FFF3E0;
+  --color-orange-100: #FFE0B2;
+  --color-orange-200: #FFCCBC;
+  --color-orange-350: #FFB74D;
+  --color-orange-400: #F27D26;
+  --color-orange-500: #F27D26;
+  --color-orange-600: #E65100;
+  --color-orange-700: #BF360C;
+  --color-orange-800: #795548;
+  --color-orange-850: #4E342E;
+  --color-orange-950: #2D1B15;
+}
+
+body {
+  background-color: var(--color-warm-50);
+  color: var(--color-warm-900);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Cozy Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-warm-50);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-warm-300);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-warm-400);
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "地味っち (Jimicchi) 公式サイト",
+  "description": "世界一ハードルの低い「超共感型ミニマルSNS」地味っち（Jimicchi）の公式紹介・体験ホームページ。心が温まるオレンジ＆アンバーの世界観と、実際の機能を体験できるインタラクティブデモを搭載。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
