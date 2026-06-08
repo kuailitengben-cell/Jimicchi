@@ -20,6 +20,7 @@ import PocoQuote from './components/PocoQuote';
 import TimelineSimulator from './components/TimelineSimulator';
 import GachaSimulator from './components/GachaSimulator';
 import PlazaSimulator from './components/PlazaSimulator';
+import JimiStockExchange from './components/JimiStockExchange';
 import {
   ArrowUpRight,
   ShieldCheck,
@@ -727,6 +728,17 @@ export default function App() {
 
             </div>
 
+          </div>
+
+          {/* 📈 DYNAMIC REAL-TIME JIMI STOCK MARKET (JSE) */}
+          <div className="mt-12" id="global-jse-section">
+            <JimiStockExchange
+              coins={coins}
+              onSpendCoins={(amount) => setCoins((prev) => prev - amount)}
+              onAddCoins={(amount) => setCoins((prev) => prev + amount)}
+              lang={lang}
+              posts={posts}
+            />
           </div>
 
         </div>

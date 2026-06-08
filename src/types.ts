@@ -86,3 +86,44 @@ export interface DajareEntry {
   hasVoted?: boolean;
 }
 
+export interface Stock {
+  id: string;
+  nameJa: string;
+  nameEn: string;
+  symbol: string;
+  price: number;
+  prevPrice: number;
+  history: number[];
+  keywords: string[];
+  descriptionJa: string;
+  descriptionEn: string;
+  changePercent: number;
+}
+
+export interface ETF {
+  id: string;
+  nameJa: string;
+  nameEn: string;
+  descriptionJa: string;
+  descriptionEn: string;
+  price: number;
+  holdings: string[];
+  changePercent: number;
+}
+
+export interface UserPortfolio {
+  shares: { [stockId: string]: number };
+  etfShares: { [etfId: string]: number };
+}
+
+export interface JseTradeLog {
+  id: string;
+  time: string;
+  username: string;
+  type: 'buy' | 'sell' | 'etf_buy' | 'etf_sell';
+  targetSymbolOrName: string;
+  amount: number;
+  price: number;
+}
+
+
